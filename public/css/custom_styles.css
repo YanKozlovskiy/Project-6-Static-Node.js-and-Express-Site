@@ -1,0 +1,36 @@
+/* 
+  Custom styles below for extra credit!
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Bungee+Tint&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+.center {
+  display: flex;
+  align-items: center;
+}
+
+h6 {
+  color: rgba(83, 83, 83, 0.986);
+}
+
+.cell h5 {
+  font-family: 'Orbitron';
+}
+
+span {
+  font-family: 'Orbitron';
+}
+
+.warning {
+  font-family: 'Bungee Tint';
+  color: #838383d8; /* makes it less bold */
+  text-shadow: 1px 2px 3px #b89090c2;
+}
+
+h1, h2, h3, li{
+  text-shadow: 1px 4px 5px #cacacac2;
+}
+
+li {
+  color: rgb(102, 168, 82);
+}

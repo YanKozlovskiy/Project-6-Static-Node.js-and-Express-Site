@@ -1,0 +1,70 @@
+{
+    "projects": [
+        {
+            "id": 0,
+            "project_name": "A Random Quote Generator",
+            "description": "Create an app that displays random famous quotes each time a button is clicked.",
+            "what_i_did": "This project integrates client-side JavaScript logic into an existing frontend codebase. A quote is randomly selected and rendered on the page via DOM manipulation. The focus of this project is updating the UI and turning a static file from a designer handoff into an interactive experience.",
+            "technologies": ["HTML5", "CSS3", "JavaScript", "Git and GitHub"],
+            "live_link": "https://randomquotegen.yankozlovskiy.workers.dev/",
+            "github_link": "https://github.com/YanKozlovskiy/Project-1-Random-Quote-Generator",
+            "alt": "Screenshot of project",
+            "image_urls": {
+                "thumbnail": "/static/images/projects/randomquote/randomquote_thumbnail.png",
+                "preview": "/static/images/projects/randomquote/randomquote_preview.gif" 
+            }
+        },
+        {
+            "id": 1,
+            "project_name": "Data Pagination and Filtering",
+            "description": "In this project, you'll use a common web development technique known as “pagination” to enhance the usability of a web page.",
+            "technologies": ["JavaScript", "DOM Manipulation", "Pre-rendered Template", "Pagination Logic", "Custom Code Integration"],
+            "live_link": "https://paginationandfiltering.yankozlovskiy.workers.dev/",
+            "github_link": "https://github.com/YanKozlovskiy/Project-2---Data-Pagination-and-Filtering",
+            "alt": "Screenshot of project",
+            "image_urls": {
+                "thumbnail": "/static/images/projects/paginationandfiltering/pagination_thumbnail.png",
+                "preview": "/static/images/projects/paginationandfiltering/pagination_preview.gif" 
+            }
+        },
+        {
+            "id": 2,
+            "project_name": "Interactive Form",
+            "description": "In this project, you'll use JavaScript to enhance an interactive registration form for a fictional Full Stack conference.",
+            "technologies": ["JavaScript", "DOM Manipulation", "Pre-rendered Template", "Form Validation Logic"],
+            "live_link": "https://interactiveform.yankozlovskiy.workers.dev/",
+            "github_link": "https://github.com/YanKozlovskiy/Project-3---Interactive-Form/tree/main/interactive-form-v3",
+            "alt": "Screenshot of project",
+            "image_urls": {
+                "thumbnail": "/static/images/projects/interactiveform/interactiveform_thumbnail.png",
+                "preview": "/static/images/projects/interactiveform/interactiveform_preview.gif" 
+            }
+        },
+        {
+            "id": 3,
+            "project_name": "OOP Game Show App",
+            "description": "In this project, you’ll use JavaScript and OOP (Object-Oriented Programming) to select a random, hidden phrase, which a player tries to guess, by clicking letters on an onscreen keyboard.",
+            "technologies": ["JavaScript", "DOM Manipulation", "Pre-rendered Template", "Object Oriented JavaScript", "Hangman Style Game"],
+            "live_link": "https://oopgameshow.yankozlovskiy.workers.dev/",
+            "github_link": "https://github.com/YanKozlovskiy/Project-4-OOP-Game-Show-App/tree/main/oop_game-v2",
+            "alt": "Screenshot of project",
+            "image_urls": {
+                "thumbnail": "/static/images/projects/oopgameshow/oopgameshow_thumbnail.png",
+                "preview": "/static/images/projects/oopgameshow/oopgameshow_preview.gif" 
+            }
+        },
+        {
+            "id": 4,
+            "project_name": "Public API Requests",
+            "description": "For this project, you'll build an app for a fictional company called Awesome Startup, a distributed company with remote employees working all over the world. They need a smart way for employees to share contact information with each other.",
+            "technologies": ["JavaScript", "DOM Manipulation", "Fetch API", "Public API", "Random User Generator API"],
+            "live_link": "https://publicapirequests.yankozlovskiy.workers.dev/",
+            "github_link": "https://github.com/YanKozlovskiy/Project-5-Public-API-Requests",
+            "alt": "Screenshot of project",
+            "image_urls": {
+                "thumbnail": "/static/images/projects/publicapirequests/publicapirequests_thumbnail.png",
+                "preview": "/static/images/projects/publicapirequests/publicapirequests_preview.gif" 
+            }
+        }
+    ]
+}

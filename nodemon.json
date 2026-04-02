@@ -1,0 +1,5 @@
+{
+    "ext": "js,mjs,cjs,pug,json",
+    "ignore": ["node_modules"],
+    "legacyWatch": true
+}

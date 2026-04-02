@@ -1,0 +1,22 @@
+body {
+    background-color: #ffffff !important;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+a {
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+img {
+    max-width: 450px; 
+    width: 90%;
+    height: auto;
+    display: inline-block;
+    border-radius: 15px;
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+html(lang="en" dir="ltr")
+    head
+        meta(charset='utf-8')
+        meta(http-equiv='x-ua-compatible', content='ie=edge')
+        meta(name='viewport', content='width=device-width, initial-scale=1.0')
+        title #{err.status} NOT FOUND
+        link(href='https://fonts.googleapis.com/css?family=Merriweather:300,400,400i,700,800', rel='stylesheet')
+        link(rel='stylesheet', href='/static/css/normalize.css')
+        link(rel='stylesheet', href='/static/css/styles.css')
+        link(rel='stylesheet', href='/static/css/error.css')
+    
+    body
+        div.center
+            a(href='/')
+                p ERROR STATUS CODE: #{err.status}
+                p ERROR MESSAGE: #{err.message}
+                img(src=`/static/images/error/404.png`, alt=`${err.status} error image`)
+                p ERROR STACK:
+            p #{err.stack}
+            
